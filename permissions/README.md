@@ -1,2 +1,3 @@
 - 0-iam_betty: switches to user betty
 - 1-who_am_i: prints the current username
+- 2-groups: prints the groups of the current user
